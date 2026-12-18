@@ -17,9 +17,9 @@ component. There is no custom component.
 
 | Profile | 1-phase | 3-phase | Entities (1F / 3F) |
 |---|---|---|---|
-| Standard (Standartinis) | `packages/p1_standard_1f.yaml` | `packages/p1_standard_3f.yaml` | 16 / 26 |
-| Advanced (Išplėstinis) | `packages/p1_advanced_1f.yaml` | `packages/p1_advanced_3f.yaml` | 24 / 42 |
-| Maximum (Maksimalus) | `packages/p1_max_1f.yaml` | `packages/p1_max_3f.yaml` | 24 / 96 |
+| Standard (Standartinis) | `packages/p1_standard_1f.yaml` | `packages/p1_standard_3f.yaml` | 17 / 27 |
+| Advanced (Išplėstinis) | `packages/p1_advanced_1f.yaml` | `packages/p1_advanced_3f.yaml` | 28 / 46 |
+| Maximum (Maksimalus) | `packages/p1_max_1f.yaml` | `packages/p1_max_3f.yaml` | 24 / 97 |
 
 CTVT meters use the 3-phase packages. Pick the profile your meter is set to;
 the full list of entities is in [`docs/sensors.md`](docs/sensors.md).

@@ -15,6 +15,7 @@ Columns: S = Standard, A = Advanced, M = Maximum; 1 / 3 = phases.
 | `energy_delivered_tariff3` | Energy Delivered T#3 | 1-0:1.8.3 | x | x | x | x | x | x |
 | `energy_delivered_tariff4` | Energy Delivered T#4 | 1-0:1.8.4 | x | x | x | x | x | x |
 | `energy_returned_lux` | Energy Returned Total | 1-0:2.8.0 | x | x | x | x | x | x |
+| `power_delivered` | Power Delivered | 1-0:1.7.0 | x | x | x | x |  |  |
 | `power_delivered_l1` | Power Delivered L1 | 1-0:21.7.0 | x | x | x | x | x | x |
 | `voltage_l1` | Voltage L1 | 1-0:32.7.0 | x | x | x | x | x | x |
 | `current_l1` | Current L1 | 1-0:31.7.0 | x | x | x | x | x | x |
@@ -33,6 +34,9 @@ Columns: S = Standard, A = Advanced, M = Maximum; 1 / 3 = phases.
 | `electricity_swells_l3` | Electricity Swells L3 | 1-0:72.36.0 |  | x |  | x |  | x |
 | `total_imported_energy` | Reactive Energy Imported Total | 1-0:3.8.0 |  |  | x | x | x | x |
 | `total_exported_energy` | Reactive Energy Exported Total | 1-0:4.8.0 |  |  | x | x | x | x |
+| `power_returned` | Power Returned | 1-0:2.7.0 |  |  | x | x |  |  |
+| `reactive_power_delivered` | Reactive Power Delivered | 1-0:3.7.0 |  |  | x | x |  |  |
+| `reactive_power_returned` | Reactive Power Returned | 1-0:4.7.0 |  |  | x | x |  |  |
 | `power_returned_l1` | Power Returned L1 | 1-0:22.7.0 |  |  | x | x | x | x |
 | `reactive_power_delivered_l1` | Reactive Power Delivered L1 | 1-0:23.7.0 |  |  | x | x | x | x |
 | `reactive_power_returned_l1` | Reactive Power Returned L1 | 1-0:24.7.0 |  |  | x | x | x | x |
@@ -79,6 +83,7 @@ Columns: S = Standard, A = Advanced, M = Maximum; 1 / 3 = phases.
 | `active_demand_net` | Active Demand Net | 1-0:16.24.0 |  |  |  |  |  | x |
 | `active_demand_abs` | Active Demand Abs | 1-0:15.24.0 |  |  |  |  |  | x |
 | `min_power_factor` | Min Power Factor | 1-0:13.3.0 |  |  |  |  |  | x |
+| `period_3_for_instantaneous_values` | Measurement Period | 1-0:0.8.2 |  |  |  |  |  | x |
 | `active_energy_import_current_average_demand` | Active Demand Import Avg | 1-0:1.4.0 |  |  |  |  |  | x |
 | `active_energy_export_current_average_demand` | Active Demand Export Avg | 1-0:2.4.0 |  |  |  |  |  | x |
 | `reactive_energy_import_current_average_demand` | Reactive Demand Import Avg | 1-0:3.4.0 |  |  |  |  |  | x |

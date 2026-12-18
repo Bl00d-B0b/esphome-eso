@@ -1,7 +1,7 @@
 # ESO P1 — Standartinis, 1F — sensor package (sensors only).
 # Maintained at github://Bl00d-B0b/esphome-eso. Pure sensor/text_sensor lists for ESPHome's
 # built-in `dsmr:` component. The consumer device declares uart + dsmr hub.
-# Counters in this profile: 12 sensor + 4 text = 16.
+# Counters in this profile: 13 sensor + 4 text = 17.
 
 sensor:
   - platform: dsmr
@@ -29,6 +29,10 @@ sensor:
     energy_returned_lux:
       name: "Energy Returned Total"
       id: energy_returned_lux
+    # 1-0:1.7.0 — Instantaneous active import power (+A)
+    power_delivered:
+      name: "Power Delivered"
+      id: power_delivered
     # 1-0:21.7.0 — Instantaneous active import power (+A) in phase L1 [kW]
     power_delivered_l1:
       name: "Power Delivered L1"

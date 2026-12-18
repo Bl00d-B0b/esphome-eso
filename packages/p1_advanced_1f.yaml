@@ -1,7 +1,7 @@
 # ESO P1 — Išplėstinis, 1F — sensor package (sensors only).
 # Maintained at github://Bl00d-B0b/esphome-eso. Pure sensor/text_sensor lists for ESPHome's
 # built-in `dsmr:` component. The consumer device declares uart + dsmr hub.
-# Counters in this profile: 20 sensor + 4 text = 24.
+# Counters in this profile: 24 sensor + 4 text = 28.
 
 sensor:
   - platform: dsmr
@@ -37,6 +37,22 @@ sensor:
     total_exported_energy:
       name: "Reactive Energy Exported Total"
       id: total_exported_energy
+    # 1-0:1.7.0 — Instantaneous active import power (+A)
+    power_delivered:
+      name: "Power Delivered"
+      id: power_delivered
+    # 1-0:2.7.0 — Instantaneous active export power (-A)
+    power_returned:
+      name: "Power Returned"
+      id: power_returned
+    # 1-0:3.7.0 — Instantaneous reactive import power (+R)
+    reactive_power_delivered:
+      name: "Reactive Power Delivered"
+      id: reactive_power_delivered
+    # 1-0:4.7.0 — Instantaneous reactive export power (-R)
+    reactive_power_returned:
+      name: "Reactive Power Returned"
+      id: reactive_power_returned
     # 1-0:21.7.0 — Instantaneous active import power (+A) in phase L1 [kW]
     power_delivered_l1:
       name: "Power Delivered L1"

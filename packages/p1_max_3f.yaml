@@ -1,7 +1,7 @@
 # ESO P1 — Maksimalus, 3F — sensor package (sensors only).
 # Maintained at github://Bl00d-B0b/esphome-eso. Pure sensor/text_sensor lists for ESPHome's
 # built-in `dsmr:` component. The consumer device declares uart + dsmr hub.
-# Counters in this profile: 88 sensor + 8 text = 96.
+# Counters in this profile: 89 sensor + 8 text = 97.
 
 sensor:
   - platform: dsmr
@@ -261,6 +261,11 @@ sensor:
     min_power_factor:
       name: "Min Power Factor"
       id: min_power_factor
+      entity_category: "diagnostic"
+    # 1-0:0.8.2 — Measurement Period 3 for Instantaneous values
+    period_3_for_instantaneous_values:
+      name: "Measurement Period"
+      id: period_3_for_instantaneous_values
       entity_category: "diagnostic"
     # 1-0:1.4.0 — Demand Register 1 - Active energy import (+A)
     active_energy_import_current_average_demand:
