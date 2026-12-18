@@ -56,15 +56,20 @@ packages:
 Set `max_telegram_length` and `rx_buffer_size` to the same value, large enough
 for a whole telegram:
 
-| Profile | Telegram size (3-phase) | `max_telegram_length` / `rx_buffer_size` |
-|---|---|---|
-| Standard | ~670 B | 1024 |
-| Advanced | ~1135 B | 1536 |
-| Maximum | ~2310 B | 3072 |
+| Profile | Phases | Telegram size | `max_telegram_length` / `rx_buffer_size` |
+|---|---|---|---|
+| Standard | 1 | ~460 B | 768 |
+| Standard | 3 | ~670 B | 1024 |
+| Advanced | 1 | ~740 B | 1024 |
+| Advanced | 3 | ~1135 B | 1536 |
+| Maximum | 1 | ~740 B | 1024 |
+| Maximum | 3 | ~2310 B | 3072 |
 
-Sizes are from ESO's example telegrams; the Maximum value was confirmed on a
-live meter. 1-phase telegrams are smaller. All fields have a fixed width, so the
-telegram length does not change at run time.
+3-phase sizes are from ESO's example telegrams; the Maximum 3-phase value was
+confirmed on a live meter. 1-phase sizes are estimated from the 3-phase
+telegrams without the L2/L3 lines (Maximum 1-phase has the same fields as
+Advanced 1-phase). All fields have a fixed width, so the telegram length does
+not change at run time.
 
 ## Data source
 
