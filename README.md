@@ -58,18 +58,17 @@ for a whole telegram:
 
 | Profile | Phases | Telegram size | `max_telegram_length` / `rx_buffer_size` |
 |---|---|---|---|
-| Standard | 1 | ~460 B | 768 |
-| Standard | 3 | ~670 B | 1024 |
-| Advanced | 1 | ~740 B | 1024 |
-| Advanced | 3 | ~1135 B | 1536 |
-| Maximum | 1 | ~740 B | 1024 |
-| Maximum | 3 | ~2310 B | 3072 |
+| Standard | 1 | 484 B | 768 |
+| Standard | 3 | 690 B | 1024 |
+| Advanced | 1 | 746 B | 1024 |
+| Advanced | 3 | 1136 B | 1536 |
+| Maximum | 1 | 644 B | 1024 |
+| Maximum | 3 | 2339 B | 3072 |
 
-3-phase sizes are from ESO's example telegrams; the Maximum 3-phase value was
-confirmed on a live meter. 1-phase sizes are estimated from the 3-phase
-telegrams without the L2/L3 lines (Maximum 1-phase has the same fields as
-Advanced 1-phase). All fields have a fixed width, so the telegram length does
-not change at run time.
+Sizes are the whole telegram, header to checksum line, with CRLF line endings.
+They are counted from the field list of each profile in ESO's data model, using
+the line formats of ESO's example telegrams. Every field has a fixed width, so
+the size does not change at run time. CTVT meters send the 3-phase telegram.
 
 ## Data source
 
