@@ -1,30 +1,16 @@
 # Contributing
 
-Contributions are welcome — new meter profiles, fixes, better names/units, docs.
+Fixes, names, units and docs are welcome.
 
-## Branches (two environments)
+## Pull requests
 
-| Branch | Purpose                                                        |
-|--------|----------------------------------------------------------------|
-| `main` | Published / stable. Devices reference `…@main`. Default + protected. |
-| `dev`  | Integration. All contributions land here first.                |
-
-## Workflow
-
-1. **Fork** the repo and branch off **`dev`**.
-2. Make your change directly in the relevant `packages/*.yaml`. Keep entries
-   consistent: one entry per OBIS object, keys must match ESPHome's built-in
-   `dsmr` platform, `id` equals the key, values are raw (no filters).
-3. Open a **pull request targeting `dev`** (set the base branch to `dev` —
-   `main` is the repo default).
-4. After review/testing on `dev`, the maintainer **publishes** by merging
-   `dev` → `main`. Released configs always come from `main`.
-
-## Want to help maintain?
-
-Just say so in an issue or PR — you're welcome to join.
-
-## No bundled code
-
-This repo ships only ESPHome YAML packages; the meter parsing is ESPHome's
-built-in `dsmr` component. There is no vendored C++ to maintain.
+1. Fork the repo and branch off `main`.
+2. Edit the relevant `packages/*.yaml`:
+   - one entry per OBIS object, with the OBIS code and description in the
+     comment above it;
+   - the key must be an ESPHome `dsmr` key, and `id` equals the key;
+   - raw values, no filters.
+3. Regenerate `docs/sensors.md` with `python scripts/gen_sensors_md.py` if
+   entities change.
+4. Open the pull request against `main`. CI validates every package and checks
+   that `docs/sensors.md` is current.

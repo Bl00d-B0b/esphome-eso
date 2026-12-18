@@ -1,5 +1,4 @@
-# Example device using ESPHome's built-in `dsmr:` component (>= 2026.2).
-# No custom component / no external_components — ESPHome manages the parser.
+# Example ESO P1 reader on a D1 mini (ESP8266). Needs ESPHome 2026.6.0 or newer.
 substitutions:
   name: eso
   uart_rx_pin: D7

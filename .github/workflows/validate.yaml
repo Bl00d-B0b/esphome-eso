@@ -1,0 +1,36 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  config:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [p1_standard_1f, p1_standard_3f, p1_advanced_1f, p1_advanced_3f, p1_max_1f, p1_max_3f]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install esphome
+      - name: esphome config
+        run: |
+          printf 'wifi_ssid: ci\nwifi_password: ci-password\n' > secrets.yaml
+          sed 's#packages/p1_max_3f.yaml#packages/${{ matrix.package }}.yaml#' example.yaml > ci.yaml
+          esphome config ci.yaml
+
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: docs/sensors.md is up to date
+        run: |
+          python scripts/gen_sensors_md.py
+          git diff --exit-code docs/sensors.md

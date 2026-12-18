@@ -189,9 +189,7 @@ sensor:
       name: "Current Sum"
       id: current_sum
     # 1-0:14.7.0 — Instantaneous net frequency; any phase
-    # NOTE: ESO sends this as float Hz (e.g. 49.5*Hz). Needs dsmr_parser >= 1.9.0
-    # (fix esphome-libs/dsmr_parser#58, merged). On ESPHome that still bundles an
-    # older parser, pull ESPHome PR #16881 via external_components — see README.
+    # ESO sends float Hz (e.g. 49.5*Hz); parsed since ESPHome 2026.6.0.
     frequency:
       name: "Frequency"
       id: frequency
