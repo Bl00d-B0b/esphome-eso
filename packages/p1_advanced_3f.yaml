@@ -105,47 +105,58 @@ sensor:
     voltage_l1:
       name: "Voltage L1"
       id: voltage_l1
+      accuracy_decimals: 1
     # 1-0:31.7.0 — Instantaneous current L1
     current_l1:
       name: "Current L1"
       id: current_l1
+      accuracy_decimals: 0
     # 1-0:52.7.0 — Instantaneous voltage L2
     voltage_l2:
       name: "Voltage L2"
       id: voltage_l2
+      accuracy_decimals: 1
     # 1-0:51.7.0 — Instantaneous current L2
     current_l2:
       name: "Current L2"
       id: current_l2
+      accuracy_decimals: 0
     # 1-0:72.7.0 — Instantaneous voltage L3
     voltage_l3:
       name: "Voltage L3"
       id: voltage_l3
+      accuracy_decimals: 1
     # 1-0:71.7.0 — Instantaneous current L3
     current_l3:
       name: "Current L3"
       id: current_l3
+      accuracy_decimals: 0
     # 1-0:14.7.0 — Instantaneous net frequency; any phase
     # ESO sends float Hz (e.g. 49.5*Hz); parsed since ESPHome 2026.6.0.
     frequency:
       name: "Frequency"
       id: frequency
+      accuracy_decimals: 1
     # 1-0:13.7.0 — Instantaneous Power factor (+A/+VA)
     power_factor:
       name: "Power Factor"
       id: power_factor
+      accuracy_decimals: 1
     # 1-0:33.7.0 — Instantaneous power factor in phase L1
     power_factor_l1:
       name: "Power Factor L1"
       id: power_factor_l1
+      accuracy_decimals: 1
     # 1-0:53.7.0 — Instantaneous power factor in phase L2
     power_factor_l2:
       name: "Power Factor L2"
       id: power_factor_l2
+      accuracy_decimals: 1
     # 1-0:73.7.0 — Instantaneous power factor in phase L3
     power_factor_l3:
       name: "Power Factor L3"
       id: power_factor_l3
+      accuracy_decimals: 1
     # 0-0:96.7.21 — Number of power failures in any phase
     electricity_failures:
       name: "Electricity Failures"

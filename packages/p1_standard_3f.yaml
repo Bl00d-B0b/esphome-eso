@@ -49,26 +49,32 @@ sensor:
     voltage_l1:
       name: "Voltage L1"
       id: voltage_l1
+      accuracy_decimals: 1
     # 1-0:31.7.0 — Instantaneous current L1
     current_l1:
       name: "Current L1"
       id: current_l1
+      accuracy_decimals: 0
     # 1-0:52.7.0 — Instantaneous voltage L2
     voltage_l2:
       name: "Voltage L2"
       id: voltage_l2
+      accuracy_decimals: 1
     # 1-0:51.7.0 — Instantaneous current L2
     current_l2:
       name: "Current L2"
       id: current_l2
+      accuracy_decimals: 0
     # 1-0:72.7.0 — Instantaneous voltage L3
     voltage_l3:
       name: "Voltage L3"
       id: voltage_l3
+      accuracy_decimals: 1
     # 1-0:71.7.0 — Instantaneous current L3
     current_l3:
       name: "Current L3"
       id: current_l3
+      accuracy_decimals: 0
     # 0-0:96.7.21 — Number of power failures in any phase
     electricity_failures:
       name: "Electricity Failures"

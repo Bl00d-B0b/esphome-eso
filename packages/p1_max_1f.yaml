@@ -57,23 +57,28 @@ sensor:
     voltage_l1:
       name: "Voltage L1"
       id: voltage_l1
+      accuracy_decimals: 1
     # 1-0:31.7.0 — Instantaneous current L1
     current_l1:
       name: "Current L1"
       id: current_l1
+      accuracy_decimals: 0
     # 1-0:14.7.0 — Instantaneous net frequency; any phase
     # ESO sends float Hz (e.g. 49.5*Hz); parsed since ESPHome 2026.6.0.
     frequency:
       name: "Frequency"
       id: frequency
+      accuracy_decimals: 1
     # 1-0:13.7.0 — Instantaneous Power factor (+A/+VA)
     power_factor:
       name: "Power Factor"
       id: power_factor
+      accuracy_decimals: 1
     # 1-0:33.7.0 — Instantaneous power factor in phase L1
     power_factor_l1:
       name: "Power Factor L1"
       id: power_factor_l1
+      accuracy_decimals: 1
     # 0-0:96.7.21 — Number of power failures in any phase
     electricity_failures:
       name: "Electricity Failures"

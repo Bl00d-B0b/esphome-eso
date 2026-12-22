@@ -137,62 +137,76 @@ sensor:
     voltage_l1:
       name: "Voltage L1"
       id: voltage_l1
+      accuracy_decimals: 1
     # 1-0:32.24.0 — Average voltage L1
     voltage_avg_l1:
       name: "Voltage Avg L1"
       id: voltage_avg_l1
+      accuracy_decimals: 1
       entity_category: "diagnostic"
     # 1-0:31.7.0 — Instantaneous current L1
     current_l1:
       name: "Current L1"
       id: current_l1
+      accuracy_decimals: 0
     # 1-0:52.7.0 — Instantaneous voltage L2
     voltage_l2:
       name: "Voltage L2"
       id: voltage_l2
+      accuracy_decimals: 1
     # 1-0:52.24.0 — Average voltage L2
     voltage_avg_l2:
       name: "Voltage Avg L2"
       id: voltage_avg_l2
+      accuracy_decimals: 1
       entity_category: "diagnostic"
     # 1-0:51.7.0 — Instantaneous current L2
     current_l2:
       name: "Current L2"
       id: current_l2
+      accuracy_decimals: 0
     # 1-0:72.7.0 — Instantaneous voltage L3
     voltage_l3:
       name: "Voltage L3"
       id: voltage_l3
+      accuracy_decimals: 1
     # 1-0:72.24.0 — Average voltage L3
     voltage_avg_l3:
       name: "Voltage Avg L3"
       id: voltage_avg_l3
+      accuracy_decimals: 1
       entity_category: "diagnostic"
     # 1-0:71.7.0 — Instantaneous current L3
     current_l3:
       name: "Current L3"
       id: current_l3
+      accuracy_decimals: 0
     # 1-0:12.7.0 — Instantaneous voltage (U) [V]
     voltage:
       name: "Voltage Average"
       id: voltage
+      accuracy_decimals: 1
     # 1-0:11.7.0 — Instantaneous current [A]
     current:
       name: "Current Total"
       id: current
+      accuracy_decimals: 0
     # 1-0:91.7.0 — Instantaneous current in neutral [A]
     current_n:
       name: "Current Neutral"
       id: current_n
+      accuracy_decimals: 0
     # 1-0:90.7.0 — Instantaneous current (sum over all phases)
     current_sum:
       name: "Current Sum"
       id: current_sum
+      accuracy_decimals: 0
     # 1-0:14.7.0 — Instantaneous net frequency; any phase
     # ESO sends float Hz (e.g. 49.5*Hz); parsed since ESPHome 2026.6.0.
     frequency:
       name: "Frequency"
       id: frequency
+      accuracy_decimals: 1
     # 1-0:15.7.0 — Instantaneous active power (|+A|+|-A|)
     abs_power:
       name: "Active Power"
@@ -245,22 +259,27 @@ sensor:
     power_factor:
       name: "Power Factor"
       id: power_factor
+      accuracy_decimals: 1
     # 1-0:33.7.0 — Instantaneous power factor in phase L1
     power_factor_l1:
       name: "Power Factor L1"
       id: power_factor_l1
+      accuracy_decimals: 1
     # 1-0:53.7.0 — Instantaneous power factor in phase L2
     power_factor_l2:
       name: "Power Factor L2"
       id: power_factor_l2
+      accuracy_decimals: 1
     # 1-0:73.7.0 — Instantaneous power factor in phase L3
     power_factor_l3:
       name: "Power Factor L3"
       id: power_factor_l3
+      accuracy_decimals: 1
     # 1-0:13.3.0 — Minimum Power factor (+A/+VA)
     min_power_factor:
       name: "Min Power Factor"
       id: min_power_factor
+      accuracy_decimals: 1
       entity_category: "diagnostic"
     # 1-0:0.8.2 — Measurement Period 3 for Instantaneous values
     period_3_for_instantaneous_values:
