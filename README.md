@@ -33,8 +33,9 @@ flag in the telegram (+03:00 / +02:00), so no `time:` source is needed.
 
 ## Decimals
 
-The packages set `accuracy_decimals` to the resolution the meter sends, so
-Home Assistant shows no digits the meter does not have:
+The packages set `accuracy_decimals` to the format of each value in the
+telegram, taken from ESO's example telegrams, so Home Assistant shows the
+digits the meter sends and no more:
 
 | Values | Unit | Decimals |
 |---|---|---|
@@ -42,7 +43,8 @@ Home Assistant shows no digits the meter does not have:
 | Power, reactive and apparent power, demand | kW, kvar, kVA | 3 |
 | Voltage | V | 1 |
 | Frequency | Hz | 1 |
-| Power factor | % | 1 |
+| Power factor (sent as a ratio, `0.996`; shown in % as `99.6`) | % | 1 |
+| Min power factor (sent and shown as a ratio, `0.000`) | - | 3 |
 | Current | A | 0 |
 | Counters, sag and swell values, measurement period | -, V, s | 0 |
 

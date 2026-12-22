@@ -3,8 +3,9 @@
 Every entity in the packages, with its `dsmr` key (also its `id`), OBIS code
 and the packages that include it. Generated from `packages/*.yaml`.
 
-Decimals: digits after the decimal point shown in Home Assistant, set to what
-the meter sends. Home Assistant shows power factors in % and may convert units.
+Decimals: digits after the decimal point, as in the telegram (ESO's example
+telegrams). Power factors are sent as a ratio with 3 decimals (`0.996`); Home
+Assistant shows them in %, where 1 decimal holds the same digits (`99.6`).
 
 Columns: S = Standard, A = Advanced, M = Maximum; 1 / 3 = phases.
 
@@ -85,7 +86,7 @@ Columns: S = Standard, A = Advanced, M = Maximum; 1 / 3 = phases.
 | `active_demand_power` | Active Demand Power | 1-0:1.24.0 | kW | 3 |  |  |  |  |  | x |
 | `active_demand_net` | Active Demand Net | 1-0:16.24.0 | kW | 3 |  |  |  |  |  | x |
 | `active_demand_abs` | Active Demand Abs | 1-0:15.24.0 | kW | 3 |  |  |  |  |  | x |
-| `min_power_factor` | Min Power Factor | 1-0:13.3.0 | % | 1 |  |  |  |  |  | x |
+| `min_power_factor` | Min Power Factor | 1-0:13.3.0 |  | 3 |  |  |  |  |  | x |
 | `period_3_for_instantaneous_values` | Measurement Period | 1-0:0.8.2 | s | 0 |  |  |  |  |  | x |
 | `active_energy_import_current_average_demand` | Active Demand Import Avg | 1-0:1.4.0 | kW | 3 |  |  |  |  |  | x |
 | `active_energy_export_current_average_demand` | Active Demand Export Avg | 1-0:2.4.0 | kW | 3 |  |  |  |  |  | x |

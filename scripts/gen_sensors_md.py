@@ -6,7 +6,7 @@ rows = {}  # key -> dict
 # Unit and decimals the dsmr component gives a key; accuracy_decimals in a package wins.
 DEFAULTS = [(r"electricity_(failures|sags|swells)", "", 0), (r"voltage_(sag|swell)_time|period_3", "s", 0),
             (r"voltage_(sag|swell)", "V", 0), (r"voltage", "V", 3), (r"current", "A", 3), (r"frequency", "Hz", 3),
-            (r".*power_factor", "%", 3), (r"apparent", "kVA", 3), (r"total_(im|ex)ported_energy|reactive_energy_(delivered|returned)", "kvarh", 3),
+            (r"min_power_factor", "", 3), (r"power_factor", "%", 3), (r"apparent", "kVA", 3), (r"total_(im|ex)ported_energy|reactive_energy_(delivered|returned)", "kvarh", 3),
             (r"reactive", "kvar", 3), (r"energy_(delivered|returned)", "kWh", 3), (r"", "kW", 3)]
 def default(key):
     return next((u, d) for pat, u, d in DEFAULTS if re.match(pat, key))
@@ -26,8 +26,9 @@ for p in order:
 out = ["# Entities", "",
        "Every entity in the packages, with its `dsmr` key (also its `id`), OBIS code",
        "and the packages that include it. Generated from `packages/*.yaml`.", "",
-       "Decimals: digits after the decimal point shown in Home Assistant, set to what",
-       "the meter sends. Home Assistant shows power factors in % and may convert units.", "",
+       "Decimals: digits after the decimal point, as in the telegram (ESO's example",
+       "telegrams). Power factors are sent as a ratio with 3 decimals (`0.996`); Home",
+       "Assistant shows them in %, where 1 decimal holds the same digits (`99.6`).", "",
        "Columns: S = Standard, A = Advanced, M = Maximum; 1 / 3 = phases.", ""]
 for sect, title in (("sensor", "Sensors"), ("text_sensor", "Text sensors")):
     num = sect == "sensor"
