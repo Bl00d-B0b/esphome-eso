@@ -31,6 +31,23 @@ Every package also adds **Meter Last Update**, a timestamp text sensor built
 from the meter clock (`0-0:1.0.0`). The UTC offset comes from the summer/winter
 flag in the telegram (+03:00 / +02:00), so no `time:` source is needed.
 
+## Decimals
+
+The packages set `accuracy_decimals` to the resolution the meter sends, so
+Home Assistant shows no digits the meter does not have:
+
+| Values | Unit | Decimals |
+|---|---|---|
+| Energy, reactive energy | kWh, kvarh | 3 |
+| Power, reactive and apparent power, demand | kW, kvar, kVA | 3 |
+| Voltage | V | 1 |
+| Frequency | Hz | 1 |
+| Power factor | % | 1 |
+| Current | A | 0 |
+| Counters, sag and swell values, measurement period | -, V, s | 0 |
+
+The value per entity is in [`docs/sensors.md`](docs/sensors.md).
+
 ## Usage
 
 ```yaml
